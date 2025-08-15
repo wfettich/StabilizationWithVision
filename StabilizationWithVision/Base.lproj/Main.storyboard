@@ -23,8 +23,22 @@
                                     <constraint firstAttribute="height" constant="195" id="LjK-WN-Ahh"/>
                                 </constraints>
                             </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MCr-BL-BTT">
+                                <rect key="frame" x="16" y="589" width="361" height="195"/>
+                                <color key="backgroundColor" systemColor="systemBrownColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="195" id="dqZ-Ti-WOq"/>
+                                </constraints>
+                            </view>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nvb-Bb-UBb">
                                 <rect key="frame" x="275" y="293" width="75" height="35"/>
+                                <color key="tintColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Button"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5Nc-Xe-Kvz">
+                                <rect key="frame" x="302" y="546" width="75" height="35"/>
+                                <color key="tintColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="plain" title="Button"/>
                             </button>
@@ -55,6 +69,15 @@
                             <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="0.5" minValue="0.0" maxValue="1" translatesAutoresizingMaskIntoConstraints="NO" id="MVn-tp-jmm">
                                 <rect key="frame" x="16" y="421" width="363" height="31"/>
                             </slider>
+                            <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="0.5" minValue="0.0" maxValue="1" translatesAutoresizingMaskIntoConstraints="NO" id="1Vs-sE-EOk">
+                                <rect key="frame" x="14" y="499" width="381" height="31"/>
+                            </slider>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Frame rate" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="C85-3B-nre">
+                                <rect key="frame" x="16" y="468" width="361" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
@@ -65,21 +88,36 @@
                             <constraint firstItem="wbV-hr-ITB" firstAttribute="top" secondItem="h4h-2K-aic" secondAttribute="bottom" constant="15" id="5rO-v2-xEG"/>
                             <constraint firstItem="h4h-2K-aic" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="68P-Z7-OlR"/>
                             <constraint firstItem="qkT-Q3-AXF" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="6av-No-u3c"/>
+                            <constraint firstItem="1Vs-sE-EOk" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="8Gx-X6-EIc"/>
+                            <constraint firstItem="1Vs-sE-EOk" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="AYO-pd-Hxu"/>
                             <constraint firstItem="968-E0-PR3" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="DEY-4M-TnM"/>
+                            <constraint firstItem="MCr-BL-BTT" firstAttribute="top" secondItem="5Nc-Xe-Kvz" secondAttribute="bottom" constant="8" symbolic="YES" id="GPL-2G-BT5"/>
                             <constraint firstItem="MVn-tp-jmm" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="18" id="GwM-zh-OgY"/>
                             <constraint firstItem="lD4-Z6-irm" firstAttribute="leading" secondItem="wbV-hr-ITB" secondAttribute="trailing" constant="36" id="KhA-YC-als"/>
+                            <constraint firstItem="MCr-BL-BTT" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="QOE-lh-VPV"/>
+                            <constraint firstItem="C85-3B-nre" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="SAj-Wd-fN9"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="nvb-Bb-UBb" secondAttribute="trailing" constant="43" id="SMf-Uz-V9G"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="MVn-tp-jmm" secondAttribute="trailing" constant="16" id="Wll-we-hNf"/>
                             <constraint firstItem="nvb-Bb-UBb" firstAttribute="top" secondItem="h4h-2K-aic" secondAttribute="bottom" constant="8" symbolic="YES" id="Yjj-IZ-4yR"/>
+                            <constraint firstItem="1Vs-sE-EOk" firstAttribute="top" secondItem="C85-3B-nre" secondAttribute="bottom" constant="10" id="ayV-cZ-7Q4"/>
+                            <constraint firstItem="MCr-BL-BTT" firstAttribute="top" secondItem="1Vs-sE-EOk" secondAttribute="bottom" constant="60" id="b1X-2O-eJK"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="5Nc-Xe-Kvz" secondAttribute="trailing" constant="16" id="dQu-OC-iyb"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="C85-3B-nre" secondAttribute="trailing" constant="16" id="ePQ-84-X3a"/>
                             <constraint firstItem="968-E0-PR3" firstAttribute="top" secondItem="nvb-Bb-UBb" secondAttribute="bottom" constant="15" id="iyX-uq-erv"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="MCr-BL-BTT" secondAttribute="trailing" constant="16" id="l7R-2n-0lG"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="h4h-2K-aic" secondAttribute="trailing" constant="16" id="qhT-aM-MB3"/>
                             <constraint firstItem="lD4-Z6-irm" firstAttribute="top" secondItem="h4h-2K-aic" secondAttribute="bottom" constant="12" id="tHM-4e-o5S"/>
                             <constraint firstItem="qkT-Q3-AXF" firstAttribute="top" secondItem="968-E0-PR3" secondAttribute="bottom" constant="17" id="tvj-11-VEa"/>
                             <constraint firstItem="h4h-2K-aic" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="90" id="uUO-Pe-cCS"/>
+                            <constraint firstItem="MCr-BL-BTT" firstAttribute="bottom" secondItem="6Tk-OE-BBY" secondAttribute="bottom" id="uo0-pz-0WV"/>
                         </constraints>
                     </view>
                     <connections>
                         <outlet property="cameraPreviewView" destination="h4h-2K-aic" id="6Di-yq-4le"/>
+                        <outlet property="frameRateLabel" destination="C85-3B-nre" id="V55-Fa-TFy"/>
+                        <outlet property="frameRateSlider" destination="1Vs-sE-EOk" id="Gl4-5F-1jf"/>
+                        <outlet property="playbackButton" destination="5Nc-Xe-Kvz" id="akc-NW-8oe"/>
+                        <outlet property="playbackView" destination="MCr-BL-BTT" id="PF7-nF-WXl"/>
                         <outlet property="recordButton" destination="nvb-Bb-UBb" id="tQO-gM-cog"/>
                         <outlet property="smoothingLabel" destination="qkT-Q3-AXF" id="je3-Di-onl"/>
                         <outlet property="smoothingSlider" destination="MVn-tp-jmm" id="r1S-fh-znx"/>
