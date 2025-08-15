@@ -1,24 +1,104 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
+        <!--Vision Stabilized Camera View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="VisionStabilizedCameraViewController" customModule="StabilizationWithVision" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="h4h-2K-aic">
+                                <rect key="frame" x="16" y="90" width="361" height="195"/>
+                                <color key="backgroundColor" systemColor="systemBrownColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="195" id="LjK-WN-Ahh"/>
+                                </constraints>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nvb-Bb-UBb">
+                                <rect key="frame" x="275" y="293" width="75" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Button"/>
+                            </button>
+                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="lD4-Z6-irm">
+                                <rect key="frame" x="145" y="297" width="51" height="31"/>
+                            </switch>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Stabilization" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wbV-hr-ITB">
+                                <rect key="frame" x="16" y="300" width="93" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Status" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="968-E0-PR3">
+                                <rect key="frame" x="16" y="343" width="361" height="21"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="21" id="2R9-3M-ncH"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Smoothing" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qkT-Q3-AXF">
+                                <rect key="frame" x="16" y="381" width="83" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="0.5" minValue="0.0" maxValue="1" translatesAutoresizingMaskIntoConstraints="NO" id="MVn-tp-jmm">
+                                <rect key="frame" x="16" y="421" width="363" height="31"/>
+                            </slider>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="968-E0-PR3" secondAttribute="trailing" constant="16" id="0Rd-iU-ea5"/>
+                            <constraint firstItem="MVn-tp-jmm" firstAttribute="top" secondItem="qkT-Q3-AXF" secondAttribute="bottom" constant="19" id="4mY-3l-QIO"/>
+                            <constraint firstItem="wbV-hr-ITB" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="5DX-tt-KhT"/>
+                            <constraint firstItem="wbV-hr-ITB" firstAttribute="top" secondItem="h4h-2K-aic" secondAttribute="bottom" constant="15" id="5rO-v2-xEG"/>
+                            <constraint firstItem="h4h-2K-aic" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="68P-Z7-OlR"/>
+                            <constraint firstItem="qkT-Q3-AXF" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="6av-No-u3c"/>
+                            <constraint firstItem="968-E0-PR3" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="DEY-4M-TnM"/>
+                            <constraint firstItem="MVn-tp-jmm" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="18" id="GwM-zh-OgY"/>
+                            <constraint firstItem="lD4-Z6-irm" firstAttribute="leading" secondItem="wbV-hr-ITB" secondAttribute="trailing" constant="36" id="KhA-YC-als"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="nvb-Bb-UBb" secondAttribute="trailing" constant="43" id="SMf-Uz-V9G"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="MVn-tp-jmm" secondAttribute="trailing" constant="16" id="Wll-we-hNf"/>
+                            <constraint firstItem="nvb-Bb-UBb" firstAttribute="top" secondItem="h4h-2K-aic" secondAttribute="bottom" constant="8" symbolic="YES" id="Yjj-IZ-4yR"/>
+                            <constraint firstItem="968-E0-PR3" firstAttribute="top" secondItem="nvb-Bb-UBb" secondAttribute="bottom" constant="15" id="iyX-uq-erv"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="h4h-2K-aic" secondAttribute="trailing" constant="16" id="qhT-aM-MB3"/>
+                            <constraint firstItem="lD4-Z6-irm" firstAttribute="top" secondItem="h4h-2K-aic" secondAttribute="bottom" constant="12" id="tHM-4e-o5S"/>
+                            <constraint firstItem="qkT-Q3-AXF" firstAttribute="top" secondItem="968-E0-PR3" secondAttribute="bottom" constant="17" id="tvj-11-VEa"/>
+                            <constraint firstItem="h4h-2K-aic" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="90" id="uUO-Pe-cCS"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="cameraPreviewView" destination="h4h-2K-aic" id="6Di-yq-4le"/>
+                        <outlet property="recordButton" destination="nvb-Bb-UBb" id="tQO-gM-cog"/>
+                        <outlet property="smoothingLabel" destination="qkT-Q3-AXF" id="je3-Di-onl"/>
+                        <outlet property="smoothingSlider" destination="MVn-tp-jmm" id="r1S-fh-znx"/>
+                        <outlet property="stabilizationLabel" destination="wbV-hr-ITB" id="XGb-9J-Pql"/>
+                        <outlet property="stabilizationToggle" destination="lD4-Z6-irm" id="fby-x8-haV"/>
+                        <outlet property="statusLabel" destination="968-E0-PR3" id="zlz-Aw-rJY"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="46.564885496183201" y="-2.1126760563380285"/>
         </scene>
     </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBrownColor">
+            <color red="0.63529411759999999" green="0.51764705879999995" blue="0.36862745099999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
 </document>
